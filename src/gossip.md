@@ -43,45 +43,6 @@ For an ephemeral store, use this dependency instead:
 
 </section>
 
-<div slot="title">JavaScript</div>
-<section>
-
-<custom-tabs category="javascript-runtime">
-
-<div slot="title">Node.js</div>
-<section>
-
-```typescript
-{{#include ../snippets/js/node/src/gossip.ts:gossip}}
-```
-
-</section>
-
-<div slot="title">Web</div>
-<section>
-
-```typescript
-{{#include ../snippets/js/web/src/gossip.ts:gossip}}
-```
-
-The Web package does not expose SQLite, so gossip data is rebuilt after a page reload.
-
-</section>
-
-<div slot="title">React Native</div>
-<section>
-
-```typescript
-{{#include ../snippets/js/react-native/src/gossip.ts:gossip}}
-```
-
-Pass an absolute path inside the application's data directory as `databasePath`.
-
-</section>
-</custom-tabs>
-
-</section>
-
 <div slot="title">Kotlin</div>
 <section>
 

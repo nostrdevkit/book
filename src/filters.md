@@ -42,47 +42,6 @@ The example limits the author, kind, lower time boundary, and number of stored r
 
 </section>
 
-<div slot="title">JavaScript</div>
-<section>
-
-<custom-tabs category="javascript-runtime">
-
-<div slot="title">Node.js</div>
-<section>
-
-```typescript
-{{#include ../snippets/js/node/src/core.ts:imports}}
-
-{{#include ../snippets/js/node/src/core.ts:filter}}
-```
-
-</section>
-
-<div slot="title">Web</div>
-<section>
-
-```typescript
-{{#include ../snippets/js/web/src/core.ts:imports}}
-
-{{#include ../snippets/js/web/src/core.ts:filter}}
-```
-
-</section>
-
-<div slot="title">React Native</div>
-<section>
-
-```typescript
-{{#include ../snippets/js/react-native/src/core.ts:imports}}
-
-{{#include ../snippets/js/react-native/src/core.ts:filter}}
-```
-
-</section>
-</custom-tabs>
-
-</section>
-
 <div slot="title">Kotlin</div>
 <section>
 

@@ -38,47 +38,6 @@ The following example reads up to 20 text notes per relay and applies a ten-seco
 
 </section>
 
-<div slot="title">JavaScript</div>
-<section>
-
-<custom-tabs category="javascript-runtime">
-
-<div slot="title">Node.js</div>
-<section>
-
-```typescript
-{{#include ../snippets/js/node/src/read.ts:imports}}
-
-{{#include ../snippets/js/node/src/read.ts:stream}}
-```
-
-</section>
-
-<div slot="title">Web</div>
-<section>
-
-```typescript
-{{#include ../snippets/js/web/src/read.ts:imports}}
-
-{{#include ../snippets/js/web/src/read.ts:stream}}
-```
-
-</section>
-
-<div slot="title">React Native</div>
-<section>
-
-```typescript
-{{#include ../snippets/js/react-native/src/read.ts:imports}}
-
-{{#include ../snippets/js/react-native/src/read.ts:stream}}
-```
-
-</section>
-</custom-tabs>
-
-</section>
-
 <div slot="title">Kotlin</div>
 <section>
 

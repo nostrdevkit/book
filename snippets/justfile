@@ -6,9 +6,6 @@ rust:
 python:
 	bash python/check.sh
 
-js:
-	bash js/check.sh
-
 kotlin:
 	cd kotlin && ./gradlew build --no-daemon
 

@@ -56,41 +56,6 @@ recovering an event that was never requested is harder.
 
 </section>
 
-<div slot="title">JavaScript</div>
-<section>
-
-<custom-tabs category="javascript-runtime">
-
-<div slot="title">Node.js</div>
-<section>
-
-```typescript
-{{#include ../snippets/js/node/src/live.ts}}
-```
-
-</section>
-
-<div slot="title">Web</div>
-<section>
-
-```typescript
-{{#include ../snippets/js/web/src/live.ts}}
-```
-
-</section>
-
-<div slot="title">React Native</div>
-<section>
-
-```typescript
-{{#include ../snippets/js/react-native/src/live.ts}}
-```
-
-</section>
-</custom-tabs>
-
-</section>
-
 <div slot="title">Kotlin</div>
 <section>
 

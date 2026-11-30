@@ -38,45 +38,6 @@ The example downloads up to 20 matching text notes into the database.
 
 </section>
 
-<div slot="title">JavaScript</div>
-<section>
-
-<custom-tabs category="javascript-runtime">
-
-<div slot="title">Node.js</div>
-<section>
-
-```typescript
-{{#include ../snippets/js/node/src/database.ts:imports}}
-
-{{#include ../snippets/js/node/src/database.ts:sync}}
-```
-
-</section>
-
-<div slot="title">Web</div>
-<section>
-
-The Web package does not bundle a persistent database. Implement `NostrDatabase` over browser storage and pass it to
-`ClientBuilder.database` before using sync. An in-memory sync is intentionally not shown because it does not provide a
-durable local replica.
-
-</section>
-
-<div slot="title">React Native</div>
-<section>
-
-```typescript
-{{#include ../snippets/js/react-native/src/database.ts:imports}}
-
-{{#include ../snippets/js/react-native/src/database.ts:sync}}
-```
-
-</section>
-</custom-tabs>
-
-</section>
-
 <div slot="title">Kotlin</div>
 <section>
 

@@ -37,42 +37,6 @@ Enable the relay API and add the database used by the example:
 
 </section>
 
-<div slot="title">JavaScript</div>
-<section>
-
-<custom-tabs category="javascript-runtime">
-
-<div slot="title">Node.js</div>
-<section>
-
-```typescript
-{{#include ../snippets/js/node/src/relay.ts}}
-```
-
-</section>
-
-<div slot="title">Web</div>
-<section>
-
-Browsers cannot listen on a TCP port and cannot host an embedded relay. Connect the Web client to a relay running in
-another process or service.
-
-</section>
-
-<div slot="title">React Native</div>
-<section>
-
-```typescript
-{{#include ../snippets/js/react-native/src/relay.ts}}
-```
-
-Pass an absolute path inside the application's data directory as `databasePath`.
-
-</section>
-</custom-tabs>
-
-</section>
-
 <div slot="title">Kotlin</div>
 <section>
 

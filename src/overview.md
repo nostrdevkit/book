@@ -24,10 +24,7 @@ Use it for clients, bots, services, and relays.
 
 ## Native bindings
 
-Python, JavaScript, Kotlin, Swift, and C# each publish one `nostr-sdk` package containing protocol and SDK APIs. Names,
+Python, Kotlin, Swift, and C# each publish one `nostr-sdk` package containing protocol and SDK APIs. Names,
 durations, iterators, nullable values, and errors follow the host language; the language tabs show those differences.
-
-JavaScript has separate packages for Node.js, Web, and React Native. Web uses WebAssembly and requires explicit
-initialization. It also cannot host an embedded relay or use the native LMDB backend.
 
 The next chapter installs the selected package. The rest of the book uses the same concepts across all language tabs.

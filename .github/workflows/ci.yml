@@ -63,29 +63,6 @@ jobs:
         working-directory: snippets/python
         run: bash check.sh
 
-  check-js:
-    runs-on: ubuntu-latest
-    strategy:
-      fail-fast: false
-      matrix:
-        runtime: [node, web, react-native]
-    steps:
-      - name: Checkout
-        uses: actions/checkout@v7
-
-      - name: Setup Node.js
-        uses: actions/setup-node@v7
-        with:
-          node-version: '22'
-
-      - name: Install dependencies
-        working-directory: snippets/js/${{ matrix.runtime }}
-        run: npm install --legacy-peer-deps
-
-      - name: Check
-        working-directory: snippets/js/${{ matrix.runtime }}
-        run: npm run check
-
   check-kotlin:
     runs-on: ubuntu-latest
     steps:

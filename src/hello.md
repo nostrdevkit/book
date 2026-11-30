@@ -23,45 +23,6 @@ publication result.
 
 </section>
 
-<div slot="title">JavaScript</div>
-<section>
-
-<custom-tabs category="javascript-runtime">
-
-<div slot="title">Node.js</div>
-<section>
-
-```typescript
-{{#include ../snippets/js/node/src/client.ts}}
-```
-
-</section>
-
-<div slot="title">Web</div>
-<section>
-
-```typescript
-{{#include ../snippets/js/web/src/client.ts}}
-```
-
-The Web package must finish `uniffiInitAsync()` before any generated SDK type is used.
-
-</section>
-
-<div slot="title">React Native</div>
-<section>
-
-```typescript
-{{#include ../snippets/js/react-native/src/client.ts}}
-```
-
-Call `publishHello` from an application task; React Native applications do not use top-level `await`.
-
-</section>
-</custom-tabs>
-
-</section>
-
 <div slot="title">Kotlin</div>
 <section>
 

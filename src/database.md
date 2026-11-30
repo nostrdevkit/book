@@ -46,47 +46,6 @@ Add the backend alongside `nostr-sdk`:
 
 </section>
 
-<div slot="title">JavaScript</div>
-<section>
-
-<custom-tabs category="javascript-runtime">
-
-<div slot="title">Node.js</div>
-<section>
-
-```typescript
-{{#include ../snippets/js/node/src/database.ts:imports}}
-
-{{#include ../snippets/js/node/src/database.ts:database}}
-```
-
-</section>
-
-<div slot="title">Web</div>
-<section>
-
-The Web package exposes the database interface but does not bundle a persistent backend. Implement `NostrDatabase`
-over browser storage and pass it to `ClientBuilder.database`; the default in-memory store is not a replacement for
-durable browser data.
-
-</section>
-
-<div slot="title">React Native</div>
-<section>
-
-```typescript
-{{#include ../snippets/js/react-native/src/database.ts:imports}}
-
-{{#include ../snippets/js/react-native/src/database.ts:database}}
-```
-
-Pass an absolute path inside the application's data directory as `databasePath`.
-
-</section>
-</custom-tabs>
-
-</section>
-
 <div slot="title">Kotlin</div>
 <section>
 
