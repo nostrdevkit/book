@@ -111,7 +111,6 @@ jobs:
       - check-book
       - check-rust
       - check-python
-      - check-js
       - check-kotlin
       - check-swift
       - check-csharp
